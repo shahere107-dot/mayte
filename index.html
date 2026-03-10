@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblia para Niños</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- MENÚ SUPERIOR -->
+<nav class="menu-top">
+  <a href="#inicio">🏠 Inicio</a>
+  <a href="#antiguo">📜 Antiguo Testamento</a>
+  <a href="#jesus">✝️ Nuevo Testamento</a>
+  <a href="#apostoles">👥 Apóstoles</a>
+</nav>
+
+<!-- MENÚ VERTICAL modo -->
+<div class="menu-vertical">
+  <button onclick="mostrarExtra('versiculos')">📖 Versículos</button>
+  <button onclick="mostrarExtra('preguntas')">🎯 Preguntas</button>
+  <button onclick="mostrarExtra('adivinanzas')">🤔 Adivinanzas</button>
+  <button onclick="mostrarExtra('imagenes')">🎨 Dibujos</button>
+  <button onclick="mostrarExtra('musica')">🎵 Música</button>
+</div>
+
+<!-- PANTALLA COMPLETA PARA CONTENIDO DEL MODO INTERACTIVO -->
+<div id="pantalla-extra" style="display:none; padding:20px;">
+  <button onclick="volver()" class="btn-volver">⬅ Volver</button>
+  <div id="contenido-extra"></div>
+</div>
+
+<!-- Contenedor de toda la página principal -->
+<div id="pagina-principal">
+
+<!-- INICIO -->
+<section id="inicio" class="contenido">
+  <div class="inicio-contenido">
+    <h1>📖Bienvenidos a nuestra página</h1>
+    <p>Aprendemos la Palabra de Dios con amor, juegos y alegría</p>
+  </div>
+</section>
+ <div class="titulo-estudio">
+    <div class="texto-titulo">
+        <h1>Estudio bíblico para niños</h1><br>
+       <p style="font-size: 25px; line-height: 1.6; text-align: center;">
+          📖 <strong>¡Hola, amiguitos! Bienvenidos a nuestra Biblia Divertida</strong> 🌟<br><br>
+           Aquí vamos a <strong>viajar juntos por las historias de la Biblia</strong>, conocer a <strong>los apóstoles</strong>, y descubrir <strong>cuentos llenos de aventuras y enseñanzas</strong>.<br>
+           También tendremos <strong>adivinanzas, preguntas y juegos</strong> para que aprender sobre el Señor sea <strong>divertido y emocionante</strong> 😄💛.<br>
+           Cada página está hecha para que sientas el <strong>amor de Dios</strong>, aprendas cosas nuevas y te diviertas mientras descubres lo maravilloso que es conocerlo. ✨🙏<br>
+           ¡Ven, explora y aprende con nosotros! 🎉
+       </p>
+    </div>
+    <img src="creacion.jpg" class="img-titulo">
+</div>
+</section>
+
+<!-- ================= ANTIGUO TESTAMENTO ================= -->
+<section id="antiguo" class="seccion">
+<h2>📜 Antiguo Testamento</h2>
+
+<div class="grid">
+
+  <div class="card card-creacion">
+
+    <img src="Dios.jpeg" alt="La Creación de Dios" class="img-card">
+
+    <h3>🌍 La Creación</h3>
+
+    <p class="cuento">
+      Hace mucho, mucho tiempo…
+      no había casas, ni árboles, ni personas.<br>
+      Todo estaba oscuro y muy calladito.<br><br>
+
+      Entonces Dios sonrió con alegría 😊
+      y dijo con una voz llena de amor:<br>
+      “¡Que exista la luz!” ✨<br>
+      ¡Y la luz apareció y brilló fuerte!<br><br>
+
+      Dios hizo el cielo bien azul ☁️
+      y la tierra para caminar.<br>
+      Creó el mar con peces 🐟<br>
+      y montañas muy grandes 🏔️<br><br>
+
+      Después llenó el mundo de flores 🌸,
+      árboles 🌳 y animalitos:<br>
+      unos vuelan 🐦, otros nadan 🐠
+      y otros corren felices 🐶<br><br>
+
+      Por último, Dios creó a las personas 👧🧒
+      con mucho, mucho amor 💖<br>
+      Dios miró todo y dijo sonriendo:
+      “¡Esto es muy bueno!” ✨
+    </p>
+
+    <a href="https://youtu.be/WsAuZzJw7cc?feature=shared"
+       target="_blank"
+       class="btn-video">
+      ▶️ Ver el video de la Creación
+    </a>
+  </div>
+
+  <div class="card card-eden">
+
+    <img src="adan.jpeg" alt="Adan y eva" class="img-card">
+
+    <h3>👫 La historia de Adán y Eva en el Jardín del Edén 🍎🌳</h3>
+
+    <p class="cuento">
+  Dios creó un lugar muy especial llamado el Jardín del Edén 🌿 Era un jardín lleno de árboles, flores y ríos hermosos.<br>
+  Allí Dios puso a Adán y a Eva para cuidarlo y disfrutarlo 😊<br>
+
+  Dios les dijo con amor:“Pueden comer de todos los árboles del jardín,<br>
+  pero no coman del árbol del conocimiento del bien y del mal”.<br><br>
+
+  Un día, una serpiente muy astuta 🐍 habló con Eva y la confundió.<br>
+  Eva tomó del fruto 🍎 y comió, y también se lo dio a Adán.<br>
+
+  Cuando desobedecieron, se sintieron tristes y avergonzados 😔<br>
+  porque sabían que no hicieron lo correcto.<br><br>
+  Dios los llamó con voz suave 💖 y ellos se escondieron.<br>
+  Dios les explicó que desobedecer trae consecuencias,<br> pero nunca dejó de amarlos ✨ <br>
+  Aunque tuvieron que salir del jardín, Dios prometió cuidarlos siempre 💕
+</p>
+
+    <a href="https://youtu.be/oTOUKFiIt9U?si=Cc5bJqHqmId-W9W_"
+       target="_blank"
+       class="btn-video">
+      ▶️ Ver el video de Adan y Eva 
+    </a>
+  </div>
+  <div class="card card-noe">
+
+  <img src="noe.jpeg" alt="Noé y el arca" class="img-card">
+
+ <h3>🚢 Noé y el Arca</h3>
+
+<p class="cuento">
+  Hace mucho tiempo, la gente se había olvidado de hacer el bien 😔  
+  Pero Noé era un hombre bueno que amaba y obedecía a Dios 💖<br><br>
+
+  Dios habló con Noé y le pidió que construyera un arca muy grande 🚢  
+  porque iba a llover mucho y quería salvar a los animales 🐘🐦🐶<br><br>
+
+  Noé obedeció sin quejarse 😊  
+  Entraron al arca dos animales de cada especie 🐾  
+  y comenzó a llover durante muchos días 🌧️<br><br>
+
+  Cuando la lluvia terminó, el arca descansó en una montaña ⛰️  
+  Dios puso un arcoíris 🌈 en el cielo  
+  como promesa de amor y cuidado para todos 💕<br><br>
+
+  Noé y su familia agradecieron a Dios por cuidarlos 🙏  
+  Los animales volvieron a correr, volar y vivir felices en la tierra 🐾  
+  Y todos recordaron que Dios siempre cumple sus promesas 💛
+</p>
+
+  <a href="https://youtu.be/07SgQIAnW4k?feature=shared"
+     target="_blank"
+     class="btn-video">
+    ▶️ Ver el video de Noé y el Arca
+  </a>
+
+</div>
+  <div class="card card-abraham">
+
+  <img src="abraham.jpeg" alt="Abraham y la promesa de Dios" class="img-card">
+
+  <h3>⭐ Abraham y la promesa de Dios</h3>
+
+<p class="cuento">
+  Abraham era un hombre bueno que confiaba mucho en Dios 💖  
+  Un día, Dios lo llamó y le dijo:<br>
+  “Abraham, deja tu tierra y ve al lugar que Yo te mostraré” 🚶‍♂️✨<br><br>
+
+  Dios le hizo una promesa muy especial ⭐  
+  Le dijo que tendría una familia tan grande  
+  como las estrellas del cielo 🌟🌟🌟<br><br>
+
+  Aunque Abraham ya era muy mayor,  
+  él creyó en Dios sin dudar 😊  
+  y obedeció con un corazón lleno de fe 💕<br><br>
+
+  Dios cumplió su promesa  
+  y enseñó que confiar en Él siempre trae bendición 🙏<br><br>
+
+  Con el tiempo nació su hijo Isaac 👶  
+  y Abraham se llenó de alegría y gratitud 💛  
+  Su familia creció como Dios lo había prometido 🌟  
+  Y todos aprendieron que Dios siempre cumple lo que promete ✨
+</p>
+
+  <a href="https://youtu.be/FzkAy5WLgxU?feature=shared"
+     target="_blank"
+     class="btn-video">
+    ▶️ Ver el video de Abraham
+  </a>
+
+</div>
+<div class="card card-jose">
+
+  <img src="jose.jpeg" alt="José y sus hermanos" class="img-card">
+
+  <h3>👕 José y sus hermanos</h3>
+
+<p class="cuento">
+  José era un joven muy bueno y obediente a Dios 💖  
+  Su papá lo amaba mucho y le regaló una túnica de muchos colores 👕✨<br><br>
+
+  Sus hermanos se pusieron celosos 😠  
+  y un día lo vendieron y lo enviaron muy lejos.<br>
+  Aunque José estaba triste, nunca dejó de confiar en Dios 🙏<br><br>
+
+  Dios cuidó de José en todo momento  
+  y lo ayudó a hacer cosas muy importantes ⭐  
+  hasta que llegó a ser un gran líder en Egipto 🏛️<br><br>
+
+  Cuando José volvió a ver a sus hermanos,  
+  no se enojó ni se vengó 😌  
+  los perdonó con amor 💕  
+  y entendió que Dios siempre tenía un buen plan ✨<br><br>
+
+  En ese tiempo hubo mucha hambre en la tierra 🌾  
+  y sus hermanos fueron a Egipto a buscar comida.  
+  José los ayudó y les dio alimento para su familia 🍞  
+  También llevó a su papá para vivir con él en Egipto 👨‍👦  
+  Toda la familia volvió a estar unida y feliz 😊  
+  Y aprendieron que el perdón y el amor siempre son lo mejor 💛
+</p>
+
+  <a href="https://youtu.be/78f4z5nr-4s?feature=shared"
+     target="_blank"
+     class="btn-video">
+    ▶️ Ver el video de José
+  </a>
+
+</div>
+  <div class="card card-moises">
+
+  <img src="moises.jpeg" alt="Moisés y el Mar Rojo" class="img-card">
+
+  <h3>🌊 Moisés y el Mar Rojo</h3>
+
+  <p class="cuento">
+Hace mucho, mucho tiempo, el pueblo de Dios vivía muy triste 😔  
+porque eran esclavos y trabajaban muy duro todos los días.<br>
+
+Dios los veía desde el cielo 💙  
+y escuchó sus oraciones.
+Entonces eligió a un hombre bueno y valiente llamado Moisés 🙏.<br><br>
+
+Dios habló con Moisés y le dijo con amor:
+“Ve y dile a mi pueblo que yo lo voy a liberar”. ✨
+
+Moisés obedeció a Dios, aunque tenía un poco de miedo 😊  
+y guió al pueblo por el desierto 🏜️.
+Caminaban juntos, confiando en Dios,  
+hasta que llegaron a un lugar muy difícil…<br><br>
+
+¡Delante de ellos estaba el Mar Rojo! 🌊  
+Y detrás venían soldados 😱  
+El pueblo se asustó mucho.<
+
+Entonces Moisés levantó su bastón ✋  
+y Dios hizo un milagro maravilloso ✨  
+¡El mar se abrió en dos! 🌊🌊
+
+El pueblo caminó por tierra seca 🚶‍♂️🚶‍♀️  
+y cruzó el mar sin mojarse los pies.
+Cuando todos pasaron, el mar volvió a cerrarse.<br><br>
+
+El pueblo saltó de alegría 🎉  
+cantó y agradeció a Dios 💖  
+porque aprendieron que Dios siempre cuida de sus hijos  
+y nunca los abandona 🌈
+</p>
+
+  <a href="https://youtu.be/O6h9SY_4oRA?feature=shared"
+     target="_blank"
+     class="btn-video">
+    ▶️ Ver el video de Moisés
+  </a>
+
+</div>
+  <div class="card card-david">
+
+  <img src="david.jpeg" alt="David y Goliat" class="img-card">
+
+  <h3>🦁 David y Goliat</h3>
+
+  <p class="cuento">
+  Hace mucho tiempo, había un niño llamado David 👦💛  
+  Él no era un soldado fuerte ni llevaba una armadura grande.<br>
+  David cuidaba ovejitas 🐑 y tocaba música para Dios 🎶.<br><br>
+
+  Un día, el pueblo de Dios estaba muy asustado 😨  
+  porque un gigante enorme llamado Goliat salía a gritar todos los días.<br>
+  Nadie se atrevía a enfrentarlo.<br><br>
+
+  David escuchó los gritos del gigante  
+  y confió en Dios con todo su corazón 💖.<br>
+  Dijo con valentía:
+  “Dios me cuida, no tengo miedo”. ✨<br><br>
+
+  David tomó solo una honda y cinco piedritas 🪨  
+  porque sabía que su fuerza venía de Dios 🙏.<br>
+  Lanzó una piedra y… ¡Dios hizo el milagro! 🌈<br><br>
+
+  El gigante cayó al suelo  
+  y el pueblo se llenó de alegría 🎉🎉.
+  Todos aprendieron que **con Dios, no importa si somos pequeños**,  
+  porque Él nos da fuerza y valentía 💪💙.
+  </p>
+
+  <a href="https://youtu.be/I8bV6U7VYfg?si=FO-9jwp_iIOiDMPX"
+     target="_blank"
+     class="btn-video">
+    ▶️ Ver el video de David y Goliat
+  </a>
+
+</div>
+<div class="card card-daniel">
+
+  <img src="daniel.jpeg" alt="Daniel en el foso de los leones" class="img-card">
+
+  <h3>🦁 Daniel y los Leones</h3>
+
+  <p class="cuento">
+  Había un hombre bueno y fiel llamado Daniel 😊  
+  Él amaba mucho a Dios y hablaba con Él todos los días 🙏.<br><br>
+
+  Daniel trabajaba ayudando al rey  
+  y hacía siempre lo correcto 💛.<br>
+  Pero algunas personas sentían celos  
+  y no querían que Daniel alabara a Dios 😠.<br><br>
+
+  Ellos hicieron una ley injusta  
+  que decía que nadie podía orar a Dios.<br>
+  Pero Daniel no dejó de orar 🙌  
+  porque confiaba en Dios con todo su corazón 💖.<br><br>
+
+  Por eso, Daniel fue llevado a un lugar peligroso  
+  llamado el foso de los leones 🦁🦁.<br>
+  Todos pensaron que los leones lo lastimarían 😟.<br><br>
+
+  Pero Dios envió a su ángel ✨  
+  y cerró la boca de los leones.<br>
+  Daniel pasó la noche tranquilo  
+  porque Dios lo cuidó 💙.<br><br>
+
+  Al día siguiente, el rey se alegró mucho 🎉  
+  y todos supieron que **Dios protege a quienes confían en Él** 🙏✨.
+  </p>
+
+  <a href="https://youtu.be/6AtfXkODi7U?feature=shared"
+     target="_blank"
+     class="btn-video">
+    ▶️ Ver el video de Daniel y los Leones
+  </a>
+
+</div>
+ <div class="card card-jonas">
+
+  <img src="jonas.jpeg" alt="Jonás y el gran pez" class="img-card">
+
+  <h3>🐋 Jonás y el Gran Pez</h3>
+
+  <p class="cuento">
+  Había un hombre llamado Jonás 😊  
+  Un día, Dios le habló con amor y le pidió que fuera a una ciudad  
+  para decirle a la gente que cambiara su comportamiento 💛.<br><br>
+
+  Pero Jonás tuvo miedo 😟  
+  y decidió huir en un barco 🚢 para ir muy lejos.<br>
+  Pensó que así podría escapar de lo que Dios le pidió.<br><br>
+
+  Mientras el barco viajaba,  
+  llegó una tormenta muy fuerte 🌪️🌊.<br>
+  Todos estaban asustados,  
+  y Jonás entendió que debía obedecer a Dios.<br><br>
+
+  Jonás cayó al mar…  
+  pero Dios no lo abandonó 💙.<br>
+  Dios envió un gran pez 🐋  
+  que lo cuidó dentro de su barriga.<br><br>
+
+  Allí, Jonás oró 🙏  
+  y prometió obedecer a Dios.<br>
+  El pez lo dejó en la orilla  
+  y Jonás fue a cumplir lo que Dios le pidió 😊✨.<br><br>
+
+  La gente escuchó, cambió su corazón 💖  
+  y todos aprendieron que **Dios perdona cuando obedecemos** 🌈.
+  </p>
+
+  <a href="https://youtu.be/HKZxQLlfTlc?feature=shared"
+     target="_blank"
+     class="btn-video">
+    ▶️ Ver el video de Jonás
+  </a>
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= NUEVO TESTAMENTO ================= -->
+<section id="jesus" class="seccion">
+<h2>✝️ Historias de Jesús</h2>
+
+<div class="grid">
+
+  <div class="card card-nacimiento">
+
+    <img src="nacimiento.jpeg" alt="Nacimiento de Jesús" class="img-card">
+
+    <h3>👶 El Nacimiento de Jesús</h3>
+
+    <p class="cuento">
+    Hace mucho tiempo, en una ciudad llamada Belén ⭐  
+    nació un bebé muy especial.<br><br>
+
+    Su mamá se llamaba María  
+    y su papá terrenal José 😊.<br>
+    Ellos viajaron mucho tiempo  
+    para llegar a Belén.<br><br>
+
+    Cuando llegaron, no había lugar en las posadas 🏠  
+    así que tuvieron que quedarse en un establo  
+    donde estaban los animalitos 🐑🐄.<br><br>
+
+    Allí nació Jesús, el Hijo de Dios 👶✨<br>
+    y María lo acostó en un pesebre lleno de paja.<br><br>
+
+    Esa noche, unos ángeles aparecieron en el cielo<br> 
+    y dijeron a los pastores:<br>
+    “¡No tengan miedo!  
+    Hoy ha nacido el Salvador!” 🌟<br><br>
+
+    Los pastores fueron a ver al bebé Jesús<br>  
+    y se llenaron de alegría 💛.<br>
+
+    Así nació Jesús,  
+    para traer amor, paz y esperanza al mundo 🌍✨.
+    </p>
+
+    <a href="https://youtu.be/lQ8fu-cKtc4?feature=shared"
+       target="_blank"
+       class="btn-video">
+       ▶️ Ver el video del nacimiento de Jesús
+    </a>
+
+  </div>
+
+  <div class="card card-niños">
+
+    <img src="niños.jpeg" alt="Nacimiento de Jesús" class="img-card">
+
+    <h3>👶 Niños</h3>
+
+   <p class="cuento">
+  Un día muchas personas querían ver a Jesús ✨  
+  y también llegaron muchos niños 👧🧒.<br><br>
+
+  Los amigos de Jesús pensaban que los niños  
+  no debían acercarse y trataron de alejarlos.<br><br>
+
+  Pero cuando Jesús vio eso, dijo con cariño 💖:<br>
+  “Dejen que los niños vengan a mí  
+  y no se lo impidan”.<br><br>
+
+  Entonces los niños se acercaron felices 😊  
+  y Jesús los abrazó, los bendijo  
+  y habló con ellos con mucho amor.<br><br>
+
+  Jesús enseñó que los niños son muy importantes  
+  para Dios y que todos debemos tener  
+  un corazón puro y alegre como ellos 🌟.<br><br>
+
+  Los niños escuchaban a Jesús con mucha alegría 😊  
+  porque Él siempre hablaba con amor y paciencia.  
+  Sus palabras llenaban sus corazones de felicidad 💛  
+  y todos aprendieron que Dios ama mucho a los niños.  
+  Desde ese día, muchos recordaron que Jesús siempre cuida de ellos ✨
+</p>
+    <a href="https://youtu.be/9vekgd0t6l4?feature=shared"
+       target="_blank"
+       class="btn-video">
+       ▶️ Ver el video del nacimiento de Jesús
+    </a>
+
+  </div>
+
+ <div class="card card-samaritano">
+
+  <img src="samaritano.jpeg" alt="El Buen Samaritano" class="img-card">
+
+  <h3>🤝 El Buen Samaritano</h3>
+
+  <p class="cuento">
+  Un día Jesús contó una historia muy especial para enseñar a las personas a amar a los demás 💛.<br><br>
+
+  Un hombre viajaba por un camino cuando unos ladrones lo atacaron 😟  
+  Le quitaron todo y lo dejaron herido al lado del camino.<br><br>
+
+  Primero pasó un hombre importante, pero no lo ayudó.  
+  Luego pasó otra persona… y tampoco lo ayudó 😔.<br><br>
+
+  Después pasó un hombre samaritano.  
+  Cuando vio al hombre herido, sintió mucha compasión 💖.<br><br>
+
+  El samaritano lo ayudó, curó sus heridas,  
+  lo llevó a un lugar seguro y pagó para que lo cuidaran.<br><br>
+
+  Con esta historia, Jesús enseñó que debemos  
+  ayudar a los demás y ser buenos con todas las personas 🤝✨.
+  </p>
+
+  <a href="https://youtu.be/VBMw3RdzRzs?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video del Buen Samaritano
+  </a>
+
+</div>
+
+  <div class="card card-tormenta">
+
+  <img src="tormenta.jpeg" alt="Jesús calma la tormenta" class="img-card">
+
+  <h3>🌊 Jesús calma la tormenta</h3>
+
+  <p class="cuento">
+  Un día Jesús y sus discípulos subieron a una barca para cruzar el lago 🚤.<br><br>
+
+  Mientras navegaban, Jesús se quedó dormido porque estaba muy cansado 😴.<br><br>
+
+  De repente empezó una gran tormenta 🌧️🌊.  
+  El viento soplaba fuerte y las olas entraban en la barca.<br><br>
+
+  Los discípulos tenían mucho miedo 😟  
+  y despertaron a Jesús diciendo:<br>
+  “¡Señor, ayúdanos!”<br><br>
+
+  Entonces Jesús se levantó, miró al viento y al mar  
+  y dijo con calma:<br>
+  “¡Silencio! ¡Quédate quieto!” ✨<br><br>
+
+  En ese mismo momento el viento se detuvo  
+  y el mar quedó tranquilo como un espejo 🌅.<br><br>
+
+  Los discípulos se quedaron sorprendidos  
+  porque hasta el viento y el mar obedecen a Jesús 💙.
+  </p>
+
+  <a href="https://youtu.be/xLLkrjJxPHk?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de Jesús calma la tormenta
+  </a>
+
+</div>
+
+  <div class="card card-oveja">
+
+  <img src="oveja.jpeg" alt="La oveja perdida" class="img-card">
+
+  <h3>🐑 La oveja perdida</h3>
+
+  <p class="cuento">
+  Jesús contó una historia muy especial sobre un pastor y sus ovejas 🐑.<br><br>
+
+  El pastor tenía 100 ovejitas y las cuidaba con mucho amor 💛.<br>
+  Cada día las guiaba a pastos verdes y agua fresca.<br><br>
+
+  Pero un día una de las ovejitas se perdió 😟.<br>
+  Tal vez se alejó buscando pasto o se distrajo por el camino.<br><br>
+
+  Cuando el pastor se dio cuenta, dejó a las 99 ovejas seguras  
+  y salió a buscar a la que se había perdido 🔍.<br><br>
+
+  Caminó por montes, campos y caminos  
+  hasta que por fin encontró a la ovejita 🐑✨.<br><br>
+
+  El pastor se puso muy feliz 😊  
+  y la cargó sobre sus hombros para llevarla a casa.<br><br>
+
+  Luego llamó a sus amigos y dijo:<br>
+  “¡Alégrense conmigo! ¡Encontré a mi oveja perdida!” 🎉<br><br>
+
+  Jesús explicó que así es el amor de Dios 💖  
+  Él siempre busca a cada persona y se alegra cuando volvemos a Él.
+  </p>
+
+  <a href="https://youtu.be/Rh44qpDoeKA?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de la oveja perdida
+  </a>
+
+</div>
+  <div class="card card-cena">
+
+  <img src="ultima_cena.jpeg" alt="La Última Cena" class="img-card">
+
+  <h3>🍞 La Última Cena</h3>
+
+  <p class="cuento">
+  Una noche muy especial, Jesús se reunió con sus amigos, los discípulos 👥.<br>
+  Ellos se sentaron juntos a la mesa para compartir la cena.<br><br>
+
+  Jesús tomó un pedazo de pan 🍞, dio gracias a Dios  
+  y lo partió para compartirlo con todos.<br>
+  Luego les dijo con amor:<br>
+  “Este pan representa mi cuerpo, que será dado por ustedes”.<br><br>
+
+  Después tomó una copa con jugo de uva 🍇  
+  y también dio gracias a Dios.<br>
+  Jesús dijo:<br>
+  “Esta copa representa la nueva promesa de Dios”.<br><br>
+
+  Los discípulos escuchaban con atención  
+  porque sabían que Jesús les estaba enseñando algo muy importante 💛.<br><br>
+
+  Jesús quería que siempre recordaran su amor  
+  y todo lo que Él haría por las personas.<br><br>
+
+  Desde ese día, los cristianos recuerdan este momento  
+  cuando comparten el pan y el vino, recordando el gran amor de Jesús ✨.
+  </p>
+
+  <a href="https://youtu.be/82nTLOCvn6U?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de la Última Cena
+  </a>
+
+</div>
+ <div class="card card-resurreccion">
+
+  <img src="resurrecion.jpeg" alt="La Resurrección de Jesús" class="img-card">
+
+  <h3>🌅 La Resurrección de Jesús</h3>
+
+  <p class="cuento">
+  Después de que Jesús murió, sus amigos estaban muy tristes 😢  
+  Pensaban que todo había terminado.<br><br>
+
+  Pero muy temprano un domingo por la mañana 🌅,  
+  unas mujeres fueron al lugar donde habían puesto a Jesús.<br><br>
+
+  Cuando llegaron, ¡algo sorprendente había pasado! 😲  
+  La piedra grande que cerraba la tumba estaba movida.<br><br>
+
+  Dentro había un ángel vestido de blanco ✨  
+  que les dijo con alegría:<br>
+  “No tengan miedo. Jesús no está aquí.  
+  ¡Él ha resucitado!”<br><br>
+
+  Las mujeres corrieron felices para contarles a los discípulos 🏃‍♀️  
+  que Jesús estaba vivo.<br><br>
+
+  Después Jesús apareció a sus amigos  
+  y ellos se llenaron de alegría 💛  
+  porque entendieron que el amor de Jesús es más fuerte que todo.<br><br>
+
+  ¡Jesús vive para siempre y siempre estará con nosotros! ✨
+  </p>
+
+  <a href="https://youtube.com/watch?v=hDAdKqkSp-o&feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de la Resurrección
+  </a>
+
+</div>
+</div>
+</body>
+</section>
+
+<!-- ================= APÓSTOLES ================= -->
+<section id="apostoles" class="seccion">
+<h2>👥 Apóstoles</h2>
+
+<div class="grid">
+  <div class="card card-pentecostes">
+
+  <img src="pentecostes.jpeg" alt="Pentecostés" class="img-card">
+
+  <h3>🔥 Pentecostés</h3>
+
+  <p class="cuento">
+  Después de que Jesús volvió al cielo,  
+  sus discípulos se reunían para orar y recordar sus enseñanzas 🙏<br><br>
+
+  Un día estaban todos juntos en una casa cuando, de repente,  
+  se escuchó un sonido fuerte como de un viento poderoso 🌬️<br><br>
+
+  Algo maravilloso ocurrió:  
+  sobre cada uno apareció algo parecido a pequeñas llamas de fuego 🔥  
+  Era el Espíritu Santo que Dios había prometido.<br><br>
+
+  Los discípulos se llenaron de alegría y valentía 💛  
+  y comenzaron a hablar de Jesús a muchas personas.<br><br>
+
+  Lo más sorprendente fue que personas de muchos países  
+  podían entender el mensaje en su propio idioma 🌍<br><br>
+
+  Desde ese día los discípulos viajaron por muchos lugares  
+  contando a todos que Jesús vive y que Dios ama a todas las personas ✨
+  </p>
+
+  <a href="https://youtu.be/V-64uYMxrg4?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de Pentecostés
+  </a>
+
+</div>
+  <div class="card card-pedro">
+
+  <img src="pedro.jpeg" alt="Pedro sana al hombre cojo" class="img-card">
+
+  <h3>🦶 Pedro sana al hombre que no podía caminar</h3>
+
+  <p class="cuento">
+  Un día el apóstol Pedro y su amigo Juan iban al templo para orar 🙏<br><br>
+
+  En la entrada del templo había un hombre que no podía caminar desde que era pequeño.  
+  Todos los días lo llevaban allí para pedir dinero a las personas que pasaban.<br><br>
+
+  Cuando vio a Pedro y a Juan, les pidió una ayuda.  
+  Pero Pedro lo miró con cariño y le dijo algo sorprendente:<br><br>
+
+  “No tengo dinero, pero te daré lo que tengo.<br>
+  En el nombre de Jesucristo… ¡levántate y camina!” ✨<br><br>
+
+  Pedro tomó al hombre de la mano y, de repente,  
+  sus pies se hicieron fuertes 🦶💪<br><br>
+
+  ¡El hombre se levantó, comenzó a caminar, saltar y alabar a Dios con mucha alegría! 😄<br><br>
+
+  Todas las personas que estaban allí se sorprendieron  
+  y entendieron que Dios había hecho un gran milagro 💖
+  </p>
+
+  <a href="https://youtube.com/watch?v=tgB_3kEJ7dw&feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video del milagro de Pedro
+  </a>
+
+</div>
+  <div class="card card-pablo">
+
+  <img src="pablo.jpeg" alt="La conversión de Pablo" class="img-card">
+
+ <h3>✨ La conversión de Pablo</h3>
+
+<p class="cuento">
+Hace muchos años vivía un hombre llamado Saulo, que después sería conocido como Pablo.<br><br>
+
+Saulo no creía en Jesús y perseguía a las personas que hablaban de Él. Pensaba que estaba haciendo lo correcto.<br><br>
+
+Un día Saulo viajaba por el camino hacia una ciudad llamada Damasco 🐎 cuando de repente una luz muy brillante apareció en el cielo ✨.<br><br>
+
+La luz era tan fuerte que Saulo cayó al suelo y escuchó una voz que decía:<br>
+“Saulo, Saulo… ¿por qué me persigues?”<br><br>
+
+Saulo preguntó con miedo: “¿Quién eres, Señor?”<br>
+Y la voz respondió: “Yo soy Jesús, a quien tú persigues”.<br><br>
+
+Después de ese momento, la vida de Saulo cambió para siempre 💖. Comprendió que Jesús era el Hijo de Dios.<br><br>
+
+Desde ese día dejó de perseguir a los cristianos y empezó a contar a todos sobre Jesús con mucho amor.<br><br>
+
+Saulo cambió su nombre a Pablo y viajó por muchos lugares enseñando el mensaje de Dios 🌍✨.
+</p>
+
+  <a href="https://youtu.be/RnHq2jEmBTI?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de la conversión de Pablo
+  </a>
+
+</div>
+ <div class="card card-silas">
+
+  <img src="pablo_silas.jpeg" alt="Pablo y Silas en la cárcel" class="img-card">
+
+ <h3>🎶 Pablo y Silas cantan en la cárcel</h3>
+
+<p class="cuento">
+Pablo y su amigo Silas viajaban por muchos lugares contando a las personas sobre Jesús 🌍✨.<br><br>
+
+Algunas personas se alegraban al escuchar el mensaje, pero otras se enojaban mucho 😠.<br><br>
+
+Un día Pablo y Silas fueron arrestados y los llevaron a una cárcel oscura y fría ⛓️, donde les pusieron cadenas en los pies para que no pudieran escapar.<br><br>
+
+Pero en lugar de estar tristes o enojados, Pablo y Silas comenzaron a orar y cantar canciones a Dios 🎶🙏, y los otros prisioneros escuchaban sorprendidos.<br><br>
+
+De repente ocurrió algo increíble… ¡La tierra empezó a temblar! 🌍💥 Fue un gran terremoto enviado por Dios. Las puertas de la cárcel se abrieron y las cadenas se rompieron.<br><br>
+
+El guardia de la cárcel tuvo mucho miedo, pero Pablo le dijo con calma: “¡No tengas miedo! Todos estamos aquí.”<br><br>
+
+Entonces el guardia entendió que Dios era poderoso y quiso aprender más sobre Jesús 💖.<br><br>
+
+Así, incluso en la cárcel, Pablo y Silas mostraron que confiar en Dios puede traer milagros maravillosos ✨.
+</p>
+
+  <a href="https://youtu.be/2ID8lMylM9w?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de Pablo y Silas
+  </a>
+
+</div>
+<div class="card card-pedro2">
+
+  <img src="pedro_agua.jpeg" alt="Pedro camina sobre el agua" class="img-card">
+
+  <h3>🌊 Pedro camina sobre el agua</h3>
+
+<p class="cuento">
+Una noche, los discípulos de Jesús estaban en un barco en medio del mar 🚤🌊. El viento soplaba muy fuerte y las olas movían el barco de un lado a otro.<br><br>
+
+De repente vieron a alguien caminando sobre el agua. ¡Era Jesús! ✨ Los discípulos se asustaron mucho, pero Jesús les dijo con voz tranquila: “No tengan miedo. Soy yo.” 💙<br><br>
+
+Entonces Pedro dijo: “Señor, si eres tú, dime que vaya hacia ti caminando sobre el agua.”<br>
+Jesús le respondió: “Ven.”<br><br>
+
+Pedro bajó del barco y comenzó a caminar sobre el agua hacia Jesús 🌊👣. Pero cuando vio el fuerte viento tuvo miedo y empezó a hundirse.<br><br>
+
+Entonces gritó: “¡Señor, sálvame!”<br>
+Jesús lo tomó de la mano y lo levantó con amor 💖.<br><br>
+
+Jesús le dijo: “¿Por qué dudaste?”<br><br>
+
+Pedro aprendió que cuando confiamos en Jesús, incluso en medio de las dificultades, Él siempre está listo para ayudarnos ✨
+</p>
+
+  <a href="https://youtu.be/gRHH-O0pZms?feature=shared"
+     target="_blank"
+     class="btn-video">
+     ▶️ Ver el video de Pedro caminando sobre el agua
+  </a>
+
+</div>
+</div>
+</section>
+
+<!-- CONTENIDO EXTRA -->
+ <!-- VERSICULOS -->
+<div id="plantillas" style="display:none;">
+
+ <div id="tpl-versiculos">
+  <h2>📖 Versículos para Aprender</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <p class="cuento">✨ “Dios es amor”<br><strong>1 Juan 4:8</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Todo lo puedo en Cristo que me fortalece”<br><strong>Filipenses 4:13</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El Señor es mi pastor; nada me faltará”<br><strong>Salmos 23:1</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Honra a tu padre y a tu madre”<br><strong>Éxodo 20:12</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Amarás a tu prójimo como a ti mismo”<br><strong>Mateo 22:39</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Dejad a los niños venir a mí”<br><strong>Mateo 19:14</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El Señor es bueno”<br><strong>Salmos 100:5</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Sed bondadosos unos con otros”<br><strong>Efesios 4:32</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Orad sin cesar”<br><strong>1 Tesalonicenses 5:17</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Dad gracias a Dios”<br><strong>1 Tesalonicenses 5:18</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El gozo del Señor es vuestra fuerza”<br><strong>Nehemías 8:10</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Dios es nuestro refugio y fortaleza”<br><strong>Salmos 46:1</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Confía en el Señor con todo tu corazón”<br><strong>Proverbios 3:5</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Lámpara es a mis pies tu palabra”<br><strong>Salmos 119:105</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El Señor te bendiga y te guarde”<br><strong>Números 6:24</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El Señor está conmigo; no temeré”<br><strong>Salmos 118:6</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Pedid y se os dará”<br><strong>Mateo 7:7</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Bienaventurados los pacificadores”<br><strong>Mateo 5:9</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El amor nunca deja de ser”<br><strong>1 Corintios 13:8</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Servíos por amor los unos a los otros”<br><strong>Gálatas 5:13</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Vestíos de amor”<br><strong>Colosenses 3:14</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “La palabra de Dios vive y permanece para siempre”<br><strong>1 Pedro 1:25</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El Señor es mi luz y mi salvación”<br><strong>Salmos 27:1</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “El Señor pelea por vosotros”<br><strong>Éxodo 14:14</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Bienaventurados los de limpio corazón”<br><strong>Mateo 5:8</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Sean humildes y amables”<br><strong>Efesios 4:2</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “La paz de Dios guardará vuestros corazones”<br><strong>Filipenses 4:7</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Jesucristo es el mismo ayer, hoy y por los siglos”<br><strong>Hebreos 13:8</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “La fe es la certeza de lo que se espera”<br><strong>Hebreos 11:1</strong></p>
+    </div>
+
+    <div class="card">
+      <p class="cuento">✨ “Alégrense siempre en el Señor”<br><strong>Filipenses 4:4</strong></p>
+    </div>
+
+  </div>
+</div>
+
+<!-- PREGUNTAS-->
+ <div id="tpl-preguntas">
+<h2>🎯 Preguntas Bíblicas</h2>
+
+<div class="grid">
+
+<div class="card pregunta">
+<p>¿Quién creó el mundo? 🌍</p>
+<button onclick="responder(this,true)">Dios</button>
+<button onclick="responder(this,false)">Noé</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién construyó el arca? 🛶</p>
+<button onclick="responder(this,false)">Moisés</button>
+<button onclick="responder(this,true)">Noé</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién fue tragado por un gran pez? 🐟</p>
+<button onclick="responder(this,true)">Jonás</button>
+<button onclick="responder(this,false)">David</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién venció a Goliat? 🪨</p>
+<button onclick="responder(this,true)">David</button>
+<button onclick="responder(this,false)">Saúl</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién abrió el Mar Rojo? 🌊</p>
+<button onclick="responder(this,true)">Moisés</button>
+<button onclick="responder(this,false)">Abraham</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién estuvo en el foso de los leones? 🦁</p>
+<button onclick="responder(this,true)">Daniel</button>
+<button onclick="responder(this,false)">Pedro</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Dónde nació Jesús? ⭐</p>
+<button onclick="responder(this,true)">Belén</button>
+<button onclick="responder(this,false)">Nazaret</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién caminó sobre el agua con Jesús? 🌊</p>
+<button onclick="responder(this,true)">Pedro</button>
+<button onclick="responder(this,false)">Juan</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién construyó el templo en Jerusalén? 🏛</p>
+<button onclick="responder(this,true)">Salomón</button>
+<button onclick="responder(this,false)">David</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién fue el primer hombre? 👨</p>
+<button onclick="responder(this,true)">Adán</button>
+<button onclick="responder(this,false)">Abraham</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién fue la primera mujer? 👩</p>
+<button onclick="responder(this,true)">Eva</button>
+<button onclick="responder(this,false)">Sara</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién era el padre de Isaac? 👴</p>
+<button onclick="responder(this,true)">Abraham</button>
+<button onclick="responder(this,false)">Moisés</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién interpretaba sueños en Egipto? 🌟</p>
+<button onclick="responder(this,true)">José</button>
+<button onclick="responder(this,false)">Pedro</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién recibió los 10 mandamientos? 📜</p>
+<button onclick="responder(this,true)">Moisés</button>
+<button onclick="responder(this,false)">Josué</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién fue tragado por el pez? 🐋</p>
+<button onclick="responder(this,true)">Jonás</button>
+<button onclick="responder(this,false)">Daniel</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién era la madre de Jesús? 👩</p>
+<button onclick="responder(this,true)">María</button>
+<button onclick="responder(this,false)">Marta</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién era el padre terrenal de Jesús? 👨</p>
+<button onclick="responder(this,true)">José</button>
+<button onclick="responder(this,false)">Pedro</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién negó a Jesús tres veces? 😔</p>
+<button onclick="responder(this,true)">Pedro</button>
+<button onclick="responder(this,false)">Juan</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién ayudó al hombre herido en la parábola? ❤️</p>
+<button onclick="responder(this,true)">Buen Samaritano</button>
+<button onclick="responder(this,false)">Sacerdote</button>
+<p class="resultado"></p>
+</div>
+
+<div class="card pregunta">
+<p>¿Quién subió al cielo en un carro de fuego? 🔥</p>
+<button onclick="responder(this,true)">Elías</button>
+<button onclick="responder(this,false)">Isaías</button>
+<p class="resultado"></p>
+</div>
+
+</div>
+</div>
+
+  <!-- ADIVINANZAS -->
+<div id="tpl-adivinanzas">
+<h2>🤔 Adivinanzas Bíblicas</h2>
+
+<div class="grid">
+
+<div class="card">
+Soy un gran barco de madera,
+salvé animales de dos en dos.
+Cuando vino el gran diluvio,
+Dios me usó. 🚢
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Noé y el Arca</p>
+</div>
+
+<div class="card">
+Era pequeño pero valiente,
+con una piedra gigante vencí.
+Confié en Dios y con fe
+al gigante derribé. 🪨
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">David</p>
+</div>
+
+<div class="card">
+Un gran pez me tragó,
+tres días allí estuve yo.
+Después Dios me salvó. 🐟
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Jonás</p>
+</div>
+
+<div class="card">
+Abrí el mar con la ayuda de Dios,
+para que el pueblo pudiera pasar.
+Guié a Israel hacia la libertad. 🌊
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Moisés</p>
+</div>
+
+<div class="card">
+Dormí con leones muy feroces,
+pero Dios me protegió.
+Ni uno solo me tocó. 🦁
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Daniel</p>
+</div>
+
+<div class="card">
+Soy la madre de Jesús,
+Dios me eligió con amor.
+Un ángel me dio la noticia. 👼
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">María</p>
+</div>
+
+<div class="card">
+Nací en un pesebre humilde,
+los pastores me vinieron a ver.
+Soy el Salvador del mundo. ⭐
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Jesús</p>
+</div>
+
+<div class="card">
+Construí un templo muy grande,
+fui un rey muy sabio también.
+Pedí sabiduría a Dios. 👑
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Salomón</p>
+</div>
+
+<div class="card">
+Dios me llamó su amigo,
+salí de mi tierra con fe.
+Soy el padre de muchas naciones. 🌟
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Abraham</p>
+</div>
+
+<div class="card">
+Me vendieron mis hermanos,
+pero Dios tenía un plan.
+Llegué a ser gobernador en Egipto. 🌾
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">José</p>
+</div>
+
+<div class="card">
+Caminé sobre el agua con Jesús,
+aunque después dudé un poco. 🌊
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Pedro</p>
+</div>
+
+<div class="card">
+Un ángel me anunció
+que iba a nacer un bebé especial.
+Sería el Hijo de Dios. 👼
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Jesús</p>
+</div>
+
+<div class="card">
+Era pastor de ovejas,
+pero después fui rey.
+También escribí muchos salmos. 🎵
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">David</p>
+</div>
+
+<div class="card">
+Viajé por muchos lugares
+hablando de Jesús.
+Antes perseguía cristianos. ✨
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Pablo</p>
+</div>
+
+<div class="card">
+Soy el primer hombre creado por Dios,
+viví en el jardín del Edén. 🌿
+<br>
+<button onclick="mostrarRespuesta(this)">Ver respuesta</button>
+<p class="respuesta">Adán</p>
+</div>
+
+</div>
+</div>
+
+  <!-- IMAGENES -->
+<div id="tpl-imagenes">
+  <h2>🎨 Dibujos Biblicos</h2>
+  <div class="grid">
+
+    <div class="card"><img src="1.jpg" class="img-card"></div>
+    <div class="card"><img src="2.jpg" class="img-card"></div>
+
+    <div class="card"><img src="3.jpg" class="img-card"></div>
+    <div class="card"><img src="4.jpg" class="img-card"></div>
+
+    <div class="card"><img src="5.jpg" class="img-card"></div>
+    <div class="card"><img src="/6.jpg" class="img-card"></div>
+
+    <div class="card"><img src="7.jpg" class="img-card"></div>
+    <div class="card"><img src="8.jpg" class="img-card"></div>
+
+    <div class="card"><img src="9.jpg" class="img-card"></div>
+    <div class="card"><img src="10.jpg" class="img-card"></div>
+
+  </div>
+</div>
+
+<!-- MUSICA -->
+<div id="tpl-musica">
+  <h2>🎵 Música Bíblica</h2>
+  <div class="grid">
+    <div class="card">
+      <p>🎶 Canción: “Tren de la Salvación”</p>
+      <audio controls class="musica">
+        <source src="audio1..mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+    <div class="card">
+      <p>🎶 Canción: “Padre Abraham”</p>
+     <audio controls class="musica">
+        <source src="audio2..mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+    <div class="card">
+      <p>🎶 Canción: “Yo tengo un AMIGO”</p>
+      <audio controls class="musica">
+        <source src="audio3.mpeg.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Mi amigo el Robot”</p>
+      <audio controls class="musica">
+        <source src="audio4.mpeg.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Dios creo el mundo”</p>
+      <audio controls class="musica">
+        <source src="audio5.mpeg.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Mi super heroe”</p>
+     <audio controls class="musica">
+        <source src="audio6.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Somos soldaditos”</p>
+      <audio controls class="musica">
+        <source src="audio7.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Jose de Egipto”</p>
+     <audio controls class="musica">
+        <source src="audio8.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “En un Barquito”</p>
+     <audio controls class="musica">
+        <source src="audio9.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Somos Niños”</p>
+     <audio controls class="musica">
+        <source src="audio10.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Cuan Grande es el amor de Dios”</p>
+      <audio controls class="musica">
+        <source src="audio11.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Zaqueo”</p>
+      <audio controls class="musica">
+        <source src="audio12.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Mi vida es de Cristo”</p>
+      <audio controls class="musica">
+        <source src="audio13.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Sansón”</p>
+      <audio controls class="musica">
+        <source src="audio14.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Los carros del Faraón”</p>
+      <audio controls class="musica">
+        <source src="auido15.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Mi corazon late por vos”</p>
+      <audio controls class="musica">
+        <source src="audio16.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “Jesús is the Lord”</p>
+     <audio controls class="musica">
+        <source src="audio17.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “El guerrero David”</p>
+      <audio controls class="musica">
+        <source src="audio18.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “El arca de Noé”</p>
+      <audio controls class="musica">
+        <source src="audio19.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+     <div class="card">
+      <p>🎶 Canción: “El patito Juan”</p>
+      <audio controls class="musica">
+        <source src="audio20.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- JAVA -->
+<script src="script.js"></script>
+
+</div>
+</body>
+</html>

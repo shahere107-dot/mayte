@@ -1,0 +1,284 @@
+/* ================= GENERAL ================= */
+body{
+padding-left:120px; /* espacio para barra lateral */
+font-family:"Comic Sans MS",cursive;
+margin:0;
+background:#fdf6e3;
+}
+
+
+/* ================= MENU SUPERIOR ================= */
+.menu-top{
+background:#c800ff;
+display:flex;
+justify-content:center;
+gap:20px;
+padding:12px;
+}
+
+.menu-top a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+font-size:16px;
+}
+
+.menu-top a:hover{
+text-decoration:underline;
+}
+
+
+/* ================= MENU VERTICAL ================= */
+.menu-vertical{
+position:fixed;
+top:50%;
+left:10px;
+transform:translateY(-50%);
+width:90px;
+padding:15px 10px;
+background:linear-gradient(180deg,#6a11cb,#2575fc);
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,0.3);
+z-index:1000;
+}
+
+.menu-vertical button{
+display:block;
+width:100%;
+margin:12px 0;
+padding:12px 5px;
+border:none;
+border-radius:18px;
+background:rgba(255,255,255,0.95);
+font-size:14px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.menu-vertical button::first-line{
+font-size:26px;
+}
+
+.menu-vertical button:hover{
+background:#ffffff;
+transform:scale(1.12);
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+/* ================= GRID HISTORIAS ================= */
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+align-items:stretch;
+}
+
+
+/* ================= TARJETAS ================= */
+.card{
+background:linear-gradient(180deg,#e3f2fd,#bbdefb);
+border:4px solid #64b5f6;
+border-radius:20px;
+padding:18px;
+box-shadow:0 6px 15px rgba(0,0,0,0.15);
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+font-size:20px;
+margin-bottom:8px;
+}
+
+.card p{
+font-size:20px;
+}
+
+
+/* ================= INICIO ================= */
+.inicio-contenido{
+max-width:2000px;
+margin:5px auto;   /* centra el contenedor */
+padding:10px;
+background:rgb(0,255,170);
+border-radius:30px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+transition:0.3s;
+text-align: center;
+}
+
+.inicio-contenido:hover{
+transform:scale(1.05);
+box-shadow:0 3px 8px rgba(0,0,0,0.10);
+}
+
+
+/* ================= PRESENTACION ================= */
+.titulo-estudio{
+max-width:2000px;
+margin:10px auto;
+padding:30px;
+background:aqua;
+border-radius:30px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.texto-titulo{
+flex:1;
+}
+
+.texto-titulo h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.texto-titulo p{
+font-size:18px;
+color:#555;
+line-height:1.5;
+}
+
+
+/* ================= IMAGEN TITULO ================= */
+.img-titulo{
+width:100%;
+max-width:1100px;
+height:auto;
+border-radius:30px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+transition:0.4s;
+}
+
+.img-titulo:hover{
+transform:scale(1.05);
+box-shadow:0 12px 25px rgba(0,0,0,0.3);
+}
+
+
+/* ================= IMAGEN TARJETAS ================= */
+.img-card{
+width:30%;
+aspect-ratio:1/1;
+object-fit:cover;
+border-radius:18px;
+margin-bottom:15px;
+transition:0.6s;
+}
+
+.img-card:hover{
+transform:scale(1.5);
+box-shadow:0 12px 25px rgba(170,214,49,0.3);
+}
+
+
+/* ================= BOTON VIDEO ================= */
+.btn-video{
+display:inline-block;
+margin-top:12px;
+padding:10px 16px;
+background:linear-gradient(135deg,#ff9800,#ff5722);
+color:white;
+text-decoration:none;
+border-radius:15px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn-video:hover{
+transform:scale(1.05);
+background:linear-gradient(135deg,#ffb74d,#ff7043);
+}
+
+
+/* ================= COLORES ANTIGUO TESTAMENTO ================= */
+.card-creacion{background:linear-gradient(180deg,#d9e3f0,#3691db);border:4px solid #3937ad;}
+.card-eden{background:linear-gradient(180deg,#9bec9f,#35b177);border:4px solid #0a700f;}
+.card-noe{background:linear-gradient(180deg,#ece140,#dbba4c);border:4px solid #e7b341;}
+.card-abraham{background:linear-gradient(180deg,#f1b7ea,#ec66cf);border:4px solid #f11fd5;}
+.card-jose{background:linear-gradient(180deg,#f0d0d0,#e96e6e);border:4px solid #da3543;}
+.card-moises{background:linear-gradient(180deg,#74c5ff,#0c98e9);border:4px solid #5255f1;}
+.card-david{background:linear-gradient(180deg,#ebf591,#b7ca09);border:4px solid #8faf01;}
+.card-daniel{background:linear-gradient(180deg,#8fd9e2,#13abd1);border:4px solid #118681;}
+.card-jonas{background:linear-gradient(180deg,#e9ebfa,#3441ec);border:4px solid #0e6096;}
+
+
+/* ================= COLORES NUEVO TESTAMENTO ================= */
+.card-nacimiento{background:linear-gradient(180deg,#bde9f0,#6fd3e6);border:4px solid #4fb7c7;}
+.card-niños{background:linear-gradient(180deg,#ffe5b4,#ffd27f);border:4px solid #ffb84d;}
+.card-samaritano{background:linear-gradient(180deg,#e6dcff,#b8a6ff);border:4px solid #8f7ee6;}
+.card-tormenta{background:linear-gradient(180deg,#e3f2fd,#90caf9);border:4px solid #42a5f5;}
+.card-oveja{background:linear-gradient(180deg,#ffe6f2,#ffb3d9);border:4px solid #ff80bf;}
+.card-cena{background:linear-gradient(180deg,#fff0b3,#ffe066);border:4px solid #ffd23f;}
+.card-resurreccion{background:linear-gradient(135deg,#fff9c4,#ffcc80,#ff8a65);border:4px solid #ff7043;}
+
+
+/* ================= APOSTOLES ================= */
+.card-pentecostes{background:linear-gradient(180deg,#fff3e0,#ffab91);border:4px solid #ff7043;}
+.card-pedro{background:linear-gradient(180deg,#fde3fb,#90caf9);border:4px solid #d742f5;}
+.card-pablo{background:linear-gradient(180deg,#f3e5f5,#ce93d8);border:4px solid #ab47bc;}
+.card-silas{background:linear-gradient(180deg,#e3f2fd,#90caf9);border:4px solid #42a5f5;}
+.card-pedro2{background:linear-gradient(180deg,#e8e3ff,#c7bfff);border:4px solid #a59cff;}
+
+
+/* ================= PREGUNTAS ================= */
+.pregunta button{
+margin:5px;
+padding:8px 14px;
+border:none;
+border-radius:10px;
+background:#ff9800;
+color:white;
+cursor:pointer;
+}
+
+.pregunta button:hover{
+background:#ff7043;
+}
+
+.resultado{
+margin-top:8px;
+font-weight:bold;
+}
+
+
+/* ================= ADIVINANZAS ================= */
+.respuesta{
+display:none;
+margin-top:10px;
+font-weight:bold;
+color:#2e7d32;
+}
+
+.card button{
+margin-top:10px;
+padding:8px 15px;
+border:none;
+border-radius:10px;
+background:#ff9800;
+color:white;
+cursor:pointer;
+}
+
+.card button:hover{
+background:#ff7043;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:700px){
+.grid{
+grid-template-columns:1fr;
+}
+}
